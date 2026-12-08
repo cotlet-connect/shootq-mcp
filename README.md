@@ -130,7 +130,7 @@ As an API endpoint: Yes. Save the inquiry list as an endpoint in Cotlet and call
 
 #### Can ChatGPT or Claude find the ShootQ leads that went quiet after a proposal and draft a follow-up?
 
-Partly. ShootQ lead workflows send automated emails and questionnaires on their own. With Cotlet, your agent lists the leads with a proposal sent over 7 days ago and no booking, shows the stage and next workflow step, and drafts a follow-up. Nothing is sent until you say yes.
+Yes. ShootQ lead workflows send automated emails and questionnaires on their own. With Cotlet, an automation in the cloud runs daily, finds leads with a proposal sent over 7 days ago and no booking, checks stage and next workflow step and sends a follow-up. Nothing is sent until you say yes to the rule once. After that it runs alone.
 
 Ask your agent: "Which ShootQ leads got a proposal more than 7 days ago and did not book? Show stage and next workflow step and draft a follow-up. Send nothing yet."
 
@@ -148,7 +148,7 @@ As an API endpoint: Yes. Save the unsigned contract list as an endpoint in Cotle
 
 #### Can ChatGPT or Claude list past due ShootQ invoices, show which got a reminder and draft a note for the rest?
 
-Partly. ShootQ job workflows can send automatic payment reminders. With Cotlet, your agent lists the past due invoices with the amount and days overdue, shows which got an automatic reminder and drafts a note for the rest. Nothing is sent until you say yes.
+Yes. ShootQ job workflows can send automatic payment reminders. With Cotlet, an automation in the cloud runs daily, lists past due invoices with amount and days overdue, skips those with an automatic reminder and sends a note for the rest. Nothing is sent until you say yes to the rule once. After that it runs alone.
 
 Ask your agent: "List ShootQ invoices past due with amount and days overdue, show which got an automatic reminder, and draft a note for the rest. Send nothing yet."
 
